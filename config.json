@@ -1,0 +1,33 @@
+{
+  "PROCEDURE_START_REGEX": "Query Received:\\s*\\{(\\d+\\.\\d+)\\}:\\s*exec\\s+procedure\\s+([A-Za-z0-9_]+).*",
+  "PROCEDURE_END_REGEX": "Query Execution Finished:\\s*\\{(\\d+\\.\\d+)\\}:\\s*(\\d+)ms",
+  "PROCEDURE_CODE_START_REGEX": "Executing procedure: \\[([\\w\\d]+)\\]",
+  "PROCEDURE_CODE_END_REGEX": "Finished executing procedure: \\[(\\w+)\\]",
+  "PLUGIN_START_REGEX": "^Started executing plug-in instance:\\s*\\[(\\d+)\\]:\\s*([A-Za-z0-9_]+)$",
+  "PLUGIN_END_REGEX": "^Finished executing plug-in instance\\s*\\[(\\d+)\\]\\s*([A-Za-z0-9_]+)\\s*Computation execution time:\\s*([\\d,\\.]+)\\s*s\\.?$",
+  "IS_SLICED_PLUGIN_TRUE_REGEX": "(?i)isSliced plugin:\\s*True",
+  "IS_SLICED_PLUGIN_FALSE_REGEX": "(?i)isSliced plugin:\\s*False",
+  "STARTED_COPYING_SCRIPT_FILES_REGEX": "Started copying script file\\(s\\) and inputs",
+  "STARTING_SCRIPT_EXECUTION_ON_SPARK_REGEX": "(?i)starting script execution on Spark",
+  "BEGINNING_SLICING_INPUTS_REGEX": "Beginning slicing inputs",
+  "DONE_SLICING_INPUTS_REGEX": "(?i)done slicing inputs",
+  "ALL_EXECUTORS_RUNNING_REGEX": "(?i)all the executors are in running state",
+  "SLICED_EXECUTION_DONE_REGEX": "(?i)\\bsliced execution done\\b",
+  "FINISHED_SCRIPT_EXECUTION_ON_SPARK_REGEX": "(?i)finished script execution on Spark",
+  "PROCESSING_RESULT_FOR_PYTHON_SCRIPT_REGEX": "Processing result for PythonScript:",
+  "TOTAL_OUTPUT_ROWS_PROCESSED_REGEX": "Total output rows processed\\s*(?P<n>\\d+)",
+  "BEGINNING_UNSLICED_PLUGIN_EXECUTION_REGEX": "Beginning unsliced plugin execution",
+  "UNSLICED_EXECUTION_DONE_REGEX": "Unsliced execution done",
+  "IBPL_STARTED_COMPUTATION_REGEX": "Started computation \\[(\\d+)\\]",
+  "IBPL_FINISHED_COMPUTATION_REGEX": "Finished computation \\[(\\d+)\\]",
+  "IBPL_INVOCATIONS_EXECUTIONS_REGEX": "Number of assignment invocations:\\s+(\\d+);\\s+executions:\\s+(\\d+)",
+  "DEFAULT_FLAGS": {
+    "UNSLICED_FALLBACK": false,
+    "LIST_MISSING": false
+  },
+  "recent_folders": [
+    "C:/Users/aniket.prakash/Downloads/XL_Logs_2025.08",
+    "C:/Users/aniket.prakash/Downloads/Promo Simulation",
+    "C:/Users/aniket.prakash/Downloads/Large R2025.12.01 Logs"
+  ]
+}
